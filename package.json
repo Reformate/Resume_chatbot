@@ -1,0 +1,9 @@
+{
+  "name": "nitish-resume-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LLM-powered chatbot that lets recruiters ask questions about Nitish Kumar Singh's resume.",
+  "engines": {
+    "node": ">=18"
+  }
+}
